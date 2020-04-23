@@ -20,3 +20,9 @@ Sloth will be updated because it pulls from the CyberSource reports
 7. Run the moneyMovement job in azure to make sure you didn't break something. (If you did, fix it or set the Status back to paid).
 8. Confirm status is Processing.
 9. Confirm transactions were created in sloth
+
+# Customer said they paid:
+1. Look in the payment events table in payments for any trascactions
+2. Look in sloth for any successful payments for the merchant id (Invoice number)
+3. Look in the CyberSource portal and search for any transactions.
+4. CC Brian on tickets if needed.
