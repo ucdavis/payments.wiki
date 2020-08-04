@@ -26,3 +26,6 @@ Sloth will be updated because it pulls from the CyberSource reports
 2. Look in sloth for any successful payments for the merchant id (Invoice number)
 3. Look in the CyberSource portal and search for any transactions.
 4. CC Brian on tickets if needed.
+
+# Scheduled Tax Report
+1. Stored in Payments folder of our on-prem report server.  Schedule set to send report out monthly.
