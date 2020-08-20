@@ -28,4 +28,6 @@ Sloth will be updated because it pulls from the CyberSource reports
 4. CC Brian on tickets if needed.
 
 # Scheduled Tax Report
-1. Stored in Payments folder of our on-prem report server.  Schedule set to send report out monthly.
+1. Stored in Payments folder of our on-prem report server (reports.caes.ucdavis.edu).  Schedule set to send report out monthly.
+2. You may need to download the stand alone report builder. A dialog will prompt you in the report server.
+3. Report RDLs are in the reports folder in github. If you make changes on the server, update github
