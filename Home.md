@@ -13,10 +13,10 @@ Sloth will be updated because it pulls from the CyberSource reports
 ## Steps to fix:
 1. Confirm info exists is sloths transactions, search by merchant id.
 2. Copy the Processor Tracking Number (Like this 58146xxxxxxxxxxx03242)
-3. Mark invoice as paid in payments UI
-4. Create a PaymentEvents Record with SSMS
+3. Create a PaymentEvents Record with SSMS
+4. Mark invoice as paid in payments UI (This will set the invoice status to completed and will need to be changed in step 6)
 5. Set Processor to Manual, ProcessorId optionally to the Processor Tracking number, the Amount, Decision to ACCEPT, and occuredDate, InvoiceId, 
-6. Edit the Invoice record. Set the Status to Paid, and the PaymentType to Manual if it is null, and the PaymentProcessorId
+6. Edit the Invoice record. Set the Status to **Paid**, and the PaymentType to Manual if it is null, and the **PaymentProcessorId**
 7. Run the moneyMovement job in azure to make sure you didn't break something. (If you did, fix it or set the Status back to paid).
 8. Confirm status is Processing.
 9. Confirm transactions were created in sloth
