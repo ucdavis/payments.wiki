@@ -31,3 +31,6 @@ Sloth will be updated because it pulls from the CyberSource reports
 1. Stored in Payments folder of our on-prem report server (reports.caes.ucdavis.edu).  Schedule set to send report out monthly.
 2. You may need to download the stand alone report builder. A dialog will prompt you in the report server.
 3. Report RDLs are in the reports folder in github. If you make changes on the server, update github
+
+# Generalized Payments Flow Diagram
+![Payment Flow](https://github.com/ucdavis/payments/blob/master/docs/Payments%20Flow.png)
