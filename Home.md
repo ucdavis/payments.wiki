@@ -1,3 +1,7 @@
+# API
+
+https://payments.ucdavis.edu/api-docs/index.html
+
 # Invoice stuck in Processing
 An invoice gets set to processing from paid with the money movement job. There was one invoice which was set to processing, but the fees transactions were not created in sloth for some reason, so every time the job ran to move to completed it couldn't find the fee transactions.
 Fix is to confirm the missing transactions in sloth, set back to Paid status with SSMS, and let the job run.
