@@ -5,7 +5,7 @@
 1. Must pass AE API validation
 2. Fund can't be one of 13U00,13U01,13U02
 3. Fund must roll up to 1200C, 1300C, or 5000C
-4. Natural Account must roll up to 41000D or 44000D
+4. Natural Account must roll up to 41000D or 44000D (but can't be either of these values. it would be invalid in #1 even if I didn't specifically check)
 
 ## PPM Strings
 1. Must pass AE API validation
