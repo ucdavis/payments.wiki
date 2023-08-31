@@ -39,7 +39,14 @@ WHERE (dbo.Teams.IsActive = 1)
 ORDER BY dbo.AspNetUsers.CampusKerberos, Role, [Team Name]`
 
 * Communicate with users about editing their accounts
+* Update config settings for AE so they can enter and validate COAs
+* Update config to showCoa
 * They can do a one time edit on existing accounts to add a COA
 * They *must* edit their Default account to have a valid COA
 * Note: By Default, when using COA, there must be a value when sending to sloth, but we don't validate it at upload time. This allows sloth to validate it and have it fixed then.
 Note!!! Sloth's validation does not include special validation that payments does for things like the fund "13U00,13U01,13U02". 
+* Don't think we need a config setting for AutoApprove in sloth. We can probably use prod AE with sandbox keys (test in test first) if that happens, AE txns should remain in scheduled status.
+
+# End of December
+* Update config to UseCoa
+* Update Sloth to use COA holding/clearing accounts.
