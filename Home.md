@@ -15,6 +15,7 @@ The money movement job in Payments should then look for the completed fees trans
 So this can happen if the provider notify fails for some reason.
 Sloth will be updated because it pulls from the CyberSource reports
 ## Steps to fix:
+(Some extra notes... If you mark it as paid, this might create a PaymentEvent, but the invoice id may be null. Try looking for this first, then just need to add the processor id) -JCS March 31, 2025
 1. Confirm info exists is sloths transactions, search by merchant id.
 2. Copy the Processor Tracking Number (Like this 58146xxxxxxxxxxx03242)
 3. Create a PaymentEvents Record with SSMS
